@@ -77,3 +77,5 @@ else{
 ```
 You can change the default value __MIN__COUNT__FOR__THREAD__ if you want. In most multithreaded functions, you can set the minimum no of loops needed and thread count as separated template argument which will be discussed later
 
+Note:- You must modify the ``macro.hpp`` file before building and installing the project
+
