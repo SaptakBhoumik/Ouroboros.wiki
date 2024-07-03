@@ -1,4 +1,4 @@
-The ``Shape`` class is basically a fixed size array of ``size_t`` and is used to denote the stride/shape of tensor or index.
+The ``Shape`` class is basically a fixed size non empty array of ``size_t`` and is used to denote the stride/shape of tensor or index.
 
 # Example usage
 ```cpp
